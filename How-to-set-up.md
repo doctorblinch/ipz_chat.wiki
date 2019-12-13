@@ -10,6 +10,8 @@ Run project
 * python start.py
 
 Or using docker:
+
 docker build -t ipz_chat .
+
 docker run ipz_chat
  
