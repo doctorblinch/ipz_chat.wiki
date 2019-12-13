@@ -1,5 +1,6 @@
 ## /login
 (methods: GET, POST)
+
 Авторизація користувача у сервісі.
 
 ## /register
